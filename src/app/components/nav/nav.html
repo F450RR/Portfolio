@@ -1,0 +1,26 @@
+
+<button
+  class="menu-icon"
+  (click)="toggleMenu()"
+  [attr.aria-label]="menuOpen() ? 'Close menu' : 'Open menu'"
+  [attr.aria-expanded]="menuOpen()">
+
+  <span class="material-symbols-outlined">
+    {{ menuOpen() ? 'close' : 'menu' }}
+  </span>
+
+</button>
+
+@if (menuOpen()) {
+  <div class="menu-overlay">
+
+    <nav>
+      <a href="#home" (click)="closeMenu()">Home</a>
+      <a href="#about" (click)="closeMenu()">About</a>
+      <a href="#skills" (click)="closeMenu()">Skills</a>
+      <a href="#projects" (click)="closeMenu()">Projects</a>
+      <a href="#contact" (click)="closeMenu()">Contact</a>
+    </nav>
+
+  </div>
+}

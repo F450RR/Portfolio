@@ -1,0 +1,37 @@
+@use '../../../variables' as *;
+
+#skills {
+  padding: 90px 10%;
+  text-align: left;
+
+  h2 {
+    color: $primary;
+    margin-bottom: 25px;
+  }
+
+  p {
+    color: $text-secondary;
+    margin-bottom: 35px;
+  }
+
+  span {
+    display: inline-block;
+
+    background: $background-card;
+    color: $primary;
+
+    padding: 15px 25px;
+    margin: 8px;
+
+    border: 1px solid $border;
+    border-radius: 10px;
+
+    transition: 0.3s;
+
+    &:hover {
+      background: $primary-hover;
+      color: white;
+      transform: translateY(-5px);
+    }
+  }
+}

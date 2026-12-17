@@ -1,0 +1,28 @@
+@use '../../../variables' as *;
+
+footer {
+  padding: 60px 10%;
+  background: $background;
+  text-align: center;
+
+  h2 {
+    color: $primary;
+    margin-bottom: 25px;
+  }
+
+  p {
+    color: $text-secondary;
+    margin: 12px 0;
+  }
+
+  a {
+    color: $primary;
+    text-decoration: none;
+    transition: 0.3s;
+
+    &:hover {
+      color: $text-primary;
+      text-decoration: underline;
+    }
+  }
+}
